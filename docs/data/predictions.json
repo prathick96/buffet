@@ -1,5 +1,31 @@
 [
   {
+    "id": 3203,
+    "time": "2026-11-28T19:18:57+00:00",
+    "symbol": "ETH/USDT",
+    "price": 1644.9,
+    "action": "SELL",
+    "conviction": 0.098,
+    "sentiment": "NEUTRAL",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3202,
+    "time": "2026-11-28T19:18:54+00:00",
+    "symbol": "BTC/USDT",
+    "price": 59273.2,
+    "action": "SELL",
+    "conviction": 0.067,
+    "sentiment": "NEUTRAL",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
     "id": 3201,
     "time": "2026-11-28T11:07:35+00:00",
     "symbol": "TCS.NS",
@@ -163,10 +189,10 @@
     "action": "SELL",
     "conviction": 0.51,
     "sentiment": "NEUTRAL",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 1644.9,
+    "fwd_return_pct": -1.574,
+    "correct": true
   },
   {
     "id": 3188,
@@ -176,10 +202,10 @@
     "action": "SELL",
     "conviction": 0.484,
     "sentiment": "NEUTRAL",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 59273.2,
+    "fwd_return_pct": -0.982,
+    "correct": true
   },
   {
     "id": 3187,
@@ -2572,31 +2598,5 @@
     "exit_price": 73602.9,
     "fwd_return_pct": -2.102,
     "correct": null
-  },
-  {
-    "id": 3003,
-    "time": "2026-11-09T17:58:49+00:00",
-    "symbol": "NVDA",
-    "price": 177.39999389648438,
-    "action": "SELL",
-    "conviction": 0.79,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 167.88999938964844,
-    "fwd_return_pct": -5.361,
-    "correct": true
-  },
-  {
-    "id": 3002,
-    "time": "2026-11-09T17:58:49+00:00",
-    "symbol": "AAPL",
-    "price": 349.3699951171875,
-    "action": "BUY",
-    "conviction": 0.739,
-    "sentiment": "BULLISH",
-    "scored": true,
-    "exit_price": 347.4700012207031,
-    "fwd_return_pct": -0.544,
-    "correct": false
   }
 ]
