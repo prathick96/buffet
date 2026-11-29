@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:10:27+00:00",
+  "updated": "2026-11-29T17:18:40+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,9 +9,9 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3192,
+    "scored": 3194,
     "directional": 2135,
-    "ties": 813,
+    "ties": 815,
     "pending": 15,
     "hit_rate": 0.51,
     "avg_signal_return_pct": 0.284,
@@ -21,27 +21,27 @@
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3192,
+      "scored": 3194,
       "directional": 2137,
-      "ties": 1055,
+      "ties": 1057,
       "hit_rate": 0.511,
       "avg_signal_return_pct": 0.286
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3174,
-      "directional": 2539,
+      "scored": 3176,
+      "directional": 2541,
       "ties": 635,
       "hit_rate": 0.495,
-      "avg_signal_return_pct": 0.307
+      "avg_signal_return_pct": 0.308
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3143,
-      "directional": 2561,
-      "ties": 582,
+      "scored": 3147,
+      "directional": 2563,
+      "ties": 584,
       "hit_rate": 0.499,
-      "avg_signal_return_pct": 0.47
+      "avg_signal_return_pct": 0.468
     }
   },
   "calibration": [
@@ -102,7 +102,7 @@
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3192,
+    "scored": 3194,
     "pending": 15
   },
   "billing": {
