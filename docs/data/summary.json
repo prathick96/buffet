@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T17:18:40+00:00",
+  "updated": "2026-11-29T23:30:18+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,23 +9,23 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3194,
-    "directional": 2135,
+    "scored": 3196,
+    "directional": 2137,
     "ties": 815,
     "pending": 15,
     "hit_rate": 0.51,
-    "avg_signal_return_pct": 0.284,
-    "sample": 2135,
+    "avg_signal_return_pct": 0.282,
+    "sample": 2137,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3194,
-      "directional": 2137,
+      "scored": 3196,
+      "directional": 2139,
       "ties": 1057,
-      "hit_rate": 0.511,
-      "avg_signal_return_pct": 0.286
+      "hit_rate": 0.51,
+      "avg_signal_return_pct": 0.284
     },
     "259200": {
       "horizon_days": 3.0,
@@ -37,11 +37,11 @@
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3147,
-      "directional": 2563,
+      "scored": 3149,
+      "directional": 2565,
       "ties": 584,
-      "hit_rate": 0.499,
-      "avg_signal_return_pct": 0.468
+      "hit_rate": 0.498,
+      "avg_signal_return_pct": 0.465
     }
   },
   "calibration": [
@@ -57,20 +57,20 @@
     {
       "symbol": "BTC/USDT",
       "horizon_days": 1.0,
-      "n": 837,
+      "n": 838,
       "wins": 432,
-      "hit_shrunk": 0.5159,
-      "avg_signed_return_pct": 0.278,
-      "multiplier": 0.5795
+      "hit_shrunk": 0.5153,
+      "avg_signed_return_pct": 0.275,
+      "multiplier": 0.5765
     },
     {
       "symbol": "ETH/USDT",
       "horizon_days": 1.0,
-      "n": 833,
+      "n": 834,
       "wins": 415,
-      "hit_shrunk": 0.4982,
-      "avg_signed_return_pct": 0.299,
-      "multiplier": 0.4911
+      "hit_shrunk": 0.4976,
+      "avg_signed_return_pct": 0.297,
+      "multiplier": 0.4882
     },
     {
       "symbol": "NVDA",
@@ -102,7 +102,7 @@
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3194,
+    "scored": 3196,
     "pending": 15
   },
   "billing": {
