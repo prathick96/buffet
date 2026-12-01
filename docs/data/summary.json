@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:47:14+00:00",
+  "updated": "2026-12-01T08:07:48+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,36 +9,36 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3208,
-    "directional": 2143,
-    "ties": 821,
-    "pending": 10,
+    "scored": 3213,
+    "directional": 2144,
+    "ties": 825,
+    "pending": 8,
     "hit_rate": 0.508,
-    "avg_signal_return_pct": 0.277,
-    "sample": 2143,
+    "avg_signal_return_pct": 0.276,
+    "sample": 2144,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3208,
-      "directional": 2145,
-      "ties": 1063,
-      "hit_rate": 0.509,
-      "avg_signal_return_pct": 0.279
+      "scored": 3213,
+      "directional": 2146,
+      "ties": 1067,
+      "hit_rate": 0.508,
+      "avg_signal_return_pct": 0.278
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3194,
-      "directional": 2555,
-      "ties": 639,
+      "scored": 3198,
+      "directional": 2558,
+      "ties": 640,
       "hit_rate": 0.494,
-      "avg_signal_return_pct": 0.299
+      "avg_signal_return_pct": 0.301
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3158,
-      "directional": 2574,
+      "scored": 3160,
+      "directional": 2576,
       "ties": 584,
       "hit_rate": 0.498,
       "avg_signal_return_pct": 0.466
@@ -66,11 +66,11 @@
     {
       "symbol": "ETH/USDT",
       "horizon_days": 1.0,
-      "n": 836,
+      "n": 837,
       "wins": 415,
-      "hit_shrunk": 0.4965,
-      "avg_signed_return_pct": 0.294,
-      "multiplier": 0.4823
+      "hit_shrunk": 0.4959,
+      "avg_signed_return_pct": 0.291,
+      "multiplier": 0.4794
     },
     {
       "symbol": "NVDA",
@@ -102,13 +102,13 @@
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3208,
-    "pending": 10
+    "scored": 3213,
+    "pending": 8
   },
   "billing": {
     "model": "claude-opus-4-8",
     "budget_usd": 20.0,
-    "month": "2026-11",
+    "month": "2026-12",
     "cost_usd": 0.0,
     "calls": 0,
     "input_tokens": 0,
