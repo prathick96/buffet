@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:31:30+00:00",
+  "updated": "2026-12-04T22:54:07+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -12,7 +12,7 @@
     "scored": 3232,
     "directional": 2160,
     "ties": 828,
-    "pending": 8,
+    "pending": 11,
     "hit_rate": 0.506,
     "avg_signal_return_pct": 0.266,
     "sample": 2160,
@@ -37,11 +37,11 @@
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3194,
-      "directional": 2602,
+      "scored": 3196,
+      "directional": 2604,
       "ties": 592,
-      "hit_rate": 0.495,
-      "avg_signal_return_pct": 0.44
+      "hit_rate": 0.496,
+      "avg_signal_return_pct": 0.45
     }
   },
   "calibration": [
@@ -103,7 +103,7 @@
   "counts": {
     "predictions": 200,
     "scored": 3232,
-    "pending": 8
+    "pending": 11
   },
   "billing": {
     "model": "claude-opus-4-8",
