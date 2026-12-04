@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:28:42+00:00",
+  "updated": "2026-12-04T06:55:12+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,49 +9,49 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3225,
-    "directional": 2155,
-    "ties": 826,
-    "pending": 6,
+    "scored": 3228,
+    "directional": 2157,
+    "ties": 827,
+    "pending": 8,
     "hit_rate": 0.506,
     "avg_signal_return_pct": 0.265,
-    "sample": 2155,
+    "sample": 2157,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3225,
-      "directional": 2157,
-      "ties": 1068,
+      "scored": 3228,
+      "directional": 2159,
+      "ties": 1069,
       "hit_rate": 0.506,
       "avg_signal_return_pct": 0.267
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3213,
-      "directional": 2570,
-      "ties": 643,
+      "scored": 3218,
+      "directional": 2574,
+      "ties": 644,
       "hit_rate": 0.492,
-      "avg_signal_return_pct": 0.288
+      "avg_signal_return_pct": 0.291
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3182,
-      "directional": 2590,
+      "scored": 3188,
+      "directional": 2596,
       "ties": 592,
       "hit_rate": 0.496,
-      "avg_signal_return_pct": 0.452
+      "avg_signal_return_pct": 0.448
     }
   },
   "calibration": [
     {
       "symbol": "AAPL",
       "horizon_days": 1.0,
-      "n": 140,
-      "wins": 61,
-      "hit_shrunk": 0.4408,
-      "avg_signed_return_pct": -0.434,
+      "n": 141,
+      "wins": 62,
+      "hit_shrunk": 0.4444,
+      "avg_signed_return_pct": -0.423,
       "multiplier": 0.25
     },
     {
@@ -93,17 +93,17 @@
     {
       "symbol": "TCS.NS",
       "horizon_days": 1.0,
-      "n": 186,
+      "n": 187,
       "wins": 103,
-      "hit_shrunk": 0.5505,
-      "avg_signed_return_pct": 0.369,
-      "multiplier": 0.7525
+      "hit_shrunk": 0.5477,
+      "avg_signed_return_pct": 0.36,
+      "multiplier": 0.7387
     }
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3225,
-    "pending": 6
+    "scored": 3228,
+    "pending": 8
   },
   "billing": {
     "model": "claude-opus-4-8",
