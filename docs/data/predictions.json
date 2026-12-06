@@ -1,5 +1,31 @@
 [
   {
+    "id": 3256,
+    "time": "2026-12-06T19:40:29+00:00",
+    "symbol": "ETH/USDT",
+    "price": 1438.35,
+    "action": "BUY",
+    "conviction": 0.483,
+    "sentiment": "BULLISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3255,
+    "time": "2026-12-06T19:40:26+00:00",
+    "symbol": "BTC/USDT",
+    "price": 46111.3,
+    "action": "BUY",
+    "conviction": 0.293,
+    "sentiment": "BULLISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
     "id": 3254,
     "time": "2026-12-06T11:10:15+00:00",
     "symbol": "ETH/USDT",
@@ -85,10 +111,10 @@
     "action": "SELL",
     "conviction": 0.79,
     "sentiment": "BEARISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 1435.99,
+    "fwd_return_pct": 11.799,
+    "correct": false
   },
   {
     "id": 3247,
@@ -98,10 +124,10 @@
     "action": "SELL",
     "conviction": 0.79,
     "sentiment": "BEARISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 46528.9,
+    "fwd_return_pct": 11.86,
+    "correct": false
   },
   {
     "id": 3246,
@@ -2571,32 +2597,6 @@
     "scored": true,
     "exit_price": 64072.5,
     "fwd_return_pct": -4.901,
-    "correct": true
-  },
-  {
-    "id": 3056,
-    "time": "2026-11-14T00:04:28+00:00",
-    "symbol": "ETH/USDT",
-    "price": 1933.54,
-    "action": "SELL",
-    "conviction": 0.28,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 1741.25,
-    "fwd_return_pct": -9.945,
-    "correct": true
-  },
-  {
-    "id": 3055,
-    "time": "2026-11-14T00:04:25+00:00",
-    "symbol": "BTC/USDT",
-    "price": 68410.0,
-    "action": "SELL",
-    "conviction": 0.42,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 63446.4,
-    "fwd_return_pct": -7.256,
     "correct": true
   }
 ]
