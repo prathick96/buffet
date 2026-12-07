@@ -1,5 +1,31 @@
 [
   {
+    "id": 3258,
+    "time": "2026-12-07T01:36:21+00:00",
+    "symbol": "ETH/USDT",
+    "price": 1434.68,
+    "action": "SELL",
+    "conviction": 0.41,
+    "sentiment": "BEARISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3257,
+    "time": "2026-12-07T01:36:18+00:00",
+    "symbol": "BTC/USDT",
+    "price": 46213.4,
+    "action": "SELL",
+    "conviction": 0.402,
+    "sentiment": "BEARISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
     "id": 3256,
     "time": "2026-12-06T19:40:29+00:00",
     "symbol": "ETH/USDT",
@@ -85,10 +111,10 @@
     "action": "BUY",
     "conviction": 0.614,
     "sentiment": "NEUTRAL",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 1440.43,
+    "fwd_return_pct": 8.223,
+    "correct": true
   },
   {
     "id": 3249,
@@ -98,10 +124,10 @@
     "action": "BUY",
     "conviction": 0.607,
     "sentiment": "NEUTRAL",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 46535.9,
+    "fwd_return_pct": 6.884,
+    "correct": true
   },
   {
     "id": 3248,
@@ -2572,31 +2598,5 @@
     "exit_price": 2430.0,
     "fwd_return_pct": 0.935,
     "correct": false
-  },
-  {
-    "id": 3058,
-    "time": "2026-11-14T07:11:45+00:00",
-    "symbol": "ETH/USDT",
-    "price": 1903.74,
-    "action": "SELL",
-    "conviction": 0.44,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 1782.18,
-    "fwd_return_pct": -6.385,
-    "correct": true
-  },
-  {
-    "id": 3057,
-    "time": "2026-11-14T07:11:42+00:00",
-    "symbol": "BTC/USDT",
-    "price": 67374.4,
-    "action": "SELL",
-    "conviction": 0.434,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 64072.5,
-    "fwd_return_pct": -4.901,
-    "correct": true
   }
 ]
