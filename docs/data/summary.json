@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:29:29+00:00",
+  "updated": "2026-12-08T22:48:04+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,49 +9,49 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3261,
-    "directional": 2182,
-    "ties": 835,
-    "pending": 8,
-    "hit_rate": 0.509,
-    "avg_signal_return_pct": 0.31,
-    "sample": 2182,
+    "scored": 3263,
+    "directional": 2183,
+    "ties": 836,
+    "pending": 11,
+    "hit_rate": 0.508,
+    "avg_signal_return_pct": 0.309,
+    "sample": 2183,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3261,
-      "directional": 2184,
-      "ties": 1077,
+      "scored": 3263,
+      "directional": 2185,
+      "ties": 1078,
       "hit_rate": 0.509,
-      "avg_signal_return_pct": 0.312
+      "avg_signal_return_pct": 0.311
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3246,
-      "directional": 2602,
+      "scored": 3250,
+      "directional": 2606,
       "ties": 644,
       "hit_rate": 0.492,
-      "avg_signal_return_pct": 0.267
+      "avg_signal_return_pct": 0.263
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3220,
-      "directional": 2628,
+      "scored": 3222,
+      "directional": 2630,
       "ties": 592,
       "hit_rate": 0.496,
-      "avg_signal_return_pct": 0.467
+      "avg_signal_return_pct": 0.46
     }
   },
   "calibration": [
     {
       "symbol": "AAPL",
       "horizon_days": 1.0,
-      "n": 142,
+      "n": 143,
       "wins": 62,
-      "hit_shrunk": 0.4416,
-      "avg_signed_return_pct": -0.424,
+      "hit_shrunk": 0.4387,
+      "avg_signed_return_pct": -0.43,
       "multiplier": 0.25
     },
     {
@@ -102,8 +102,8 @@
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3261,
-    "pending": 8
+    "scored": 3263,
+    "pending": 11
   },
   "billing": {
     "model": "claude-opus-4-8",
