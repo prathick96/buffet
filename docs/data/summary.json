@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:35:00+00:00",
+  "updated": "2026-12-12T11:37:07+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,39 +9,39 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3286,
-    "directional": 2200,
-    "ties": 841,
+    "scored": 3289,
+    "directional": 2202,
+    "ties": 842,
     "pending": 9,
     "hit_rate": 0.508,
-    "avg_signal_return_pct": 0.309,
-    "sample": 2200,
+    "avg_signal_return_pct": 0.307,
+    "sample": 2202,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3286,
-      "directional": 2202,
-      "ties": 1084,
-      "hit_rate": 0.509,
-      "avg_signal_return_pct": 0.311
+      "scored": 3289,
+      "directional": 2204,
+      "ties": 1085,
+      "hit_rate": 0.508,
+      "avg_signal_return_pct": 0.309
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3272,
-      "directional": 2620,
-      "ties": 652,
+      "scored": 3276,
+      "directional": 2623,
+      "ties": 653,
       "hit_rate": 0.492,
       "avg_signal_return_pct": 0.269
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3242,
-      "directional": 2650,
-      "ties": 592,
-      "hit_rate": 0.497,
-      "avg_signal_return_pct": 0.459
+      "scored": 3246,
+      "directional": 2653,
+      "ties": 593,
+      "hit_rate": 0.496,
+      "avg_signal_return_pct": 0.453
     }
   },
   "calibration": [
@@ -57,11 +57,11 @@
     {
       "symbol": "BTC/USDT",
       "horizon_days": 1.0,
-      "n": 856,
+      "n": 857,
       "wins": 443,
-      "hit_shrunk": 0.5173,
-      "avg_signed_return_pct": 0.325,
-      "multiplier": 0.5864
+      "hit_shrunk": 0.5167,
+      "avg_signed_return_pct": 0.323,
+      "multiplier": 0.5834
     },
     {
       "symbol": "ETH/USDT",
@@ -93,16 +93,16 @@
     {
       "symbol": "TCS.NS",
       "horizon_days": 1.0,
-      "n": 194,
+      "n": 195,
       "wins": 107,
-      "hit_shrunk": 0.5485,
-      "avg_signed_return_pct": 0.408,
-      "multiplier": 0.7427
+      "hit_shrunk": 0.5459,
+      "avg_signed_return_pct": 0.401,
+      "multiplier": 0.7295
     }
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3286,
+    "scored": 3289,
     "pending": 9
   },
   "billing": {
