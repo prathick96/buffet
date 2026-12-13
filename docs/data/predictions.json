@@ -1,5 +1,31 @@
 [
   {
+    "id": 3300,
+    "time": "2026-12-13T03:32:53+00:00",
+    "symbol": "ETH/USDT",
+    "price": 1475.56,
+    "action": "BUY",
+    "conviction": 0.537,
+    "sentiment": "BULLISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3299,
+    "time": "2026-12-13T03:32:50+00:00",
+    "symbol": "BTC/USDT",
+    "price": 48121.5,
+    "action": "BUY",
+    "conviction": 0.474,
+    "sentiment": "BULLISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
     "id": 3298,
     "time": "2026-12-12T11:37:02+00:00",
     "symbol": "TCS.NS",
@@ -85,10 +111,10 @@
     "action": "BUY",
     "conviction": 0.365,
     "sentiment": "BULLISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 1468.02,
+    "fwd_return_pct": 1.561,
+    "correct": true
   },
   {
     "id": 3291,
@@ -98,10 +124,10 @@
     "action": "BUY",
     "conviction": 0.387,
     "sentiment": "BULLISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 48023.7,
+    "fwd_return_pct": 2.657,
+    "correct": true
   },
   {
     "id": 3290,
@@ -2571,32 +2597,6 @@
     "scored": true,
     "exit_price": 1759.81,
     "fwd_return_pct": 0.399,
-    "correct": null
-  },
-  {
-    "id": 3100,
-    "time": "2026-11-18T20:59:45+00:00",
-    "symbol": "BTC/USDT",
-    "price": 62570.9,
-    "action": "SELL",
-    "conviction": 0.783,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 62100.5,
-    "fwd_return_pct": -0.752,
-    "correct": true
-  },
-  {
-    "id": 3099,
-    "time": "2026-11-18T12:34:24+00:00",
-    "symbol": "ETH/USDT",
-    "price": 1798.5,
-    "action": "SELL",
-    "conviction": 0.478,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 1806.2,
-    "fwd_return_pct": 0.428,
     "correct": null
   }
 ]
