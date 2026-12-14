@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:39:43+00:00",
+  "updated": "2026-12-14T08:23:26+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,37 +9,37 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3293,
-    "directional": 2204,
-    "ties": 844,
-    "pending": 9,
-    "hit_rate": 0.508,
-    "avg_signal_return_pct": 0.309,
-    "sample": 2204,
+    "scored": 3297,
+    "directional": 2207,
+    "ties": 845,
+    "pending": 8,
+    "hit_rate": 0.507,
+    "avg_signal_return_pct": 0.307,
+    "sample": 2207,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3293,
-      "directional": 2206,
-      "ties": 1087,
-      "hit_rate": 0.509,
-      "avg_signal_return_pct": 0.311
+      "scored": 3297,
+      "directional": 2209,
+      "ties": 1088,
+      "hit_rate": 0.508,
+      "avg_signal_return_pct": 0.309
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3280,
-      "directional": 2625,
+      "scored": 3287,
+      "directional": 2632,
       "ties": 655,
-      "hit_rate": 0.492,
-      "avg_signal_return_pct": 0.266
+      "hit_rate": 0.491,
+      "avg_signal_return_pct": 0.26
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3254,
-      "directional": 2661,
-      "ties": 593,
+      "scored": 3260,
+      "directional": 2666,
+      "ties": 594,
       "hit_rate": 0.497,
       "avg_signal_return_pct": 0.458
     }
@@ -57,11 +57,11 @@
     {
       "symbol": "BTC/USDT",
       "horizon_days": 1.0,
-      "n": 858,
+      "n": 859,
       "wins": 444,
-      "hit_shrunk": 0.5172,
-      "avg_signed_return_pct": 0.326,
-      "multiplier": 0.5862
+      "hit_shrunk": 0.5166,
+      "avg_signed_return_pct": 0.324,
+      "multiplier": 0.5832
     },
     {
       "symbol": "ETH/USDT",
@@ -93,17 +93,17 @@
     {
       "symbol": "TCS.NS",
       "horizon_days": 1.0,
-      "n": 195,
+      "n": 197,
       "wins": 107,
-      "hit_shrunk": 0.5459,
-      "avg_signed_return_pct": 0.401,
-      "multiplier": 0.7295
+      "hit_shrunk": 0.5407,
+      "avg_signed_return_pct": 0.386,
+      "multiplier": 0.7033
     }
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3293,
-    "pending": 9
+    "scored": 3297,
+    "pending": 8
   },
   "billing": {
     "model": "claude-opus-4-8",
