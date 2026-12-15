@@ -1,5 +1,70 @@
 [
   {
+    "id": 3310,
+    "time": "2026-12-15T05:54:06+00:00",
+    "symbol": "TCS.NS",
+    "price": 2663.89990234375,
+    "action": "BUY",
+    "conviction": 0.753,
+    "sentiment": "BULLISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3309,
+    "time": "2026-12-15T05:54:05+00:00",
+    "symbol": "NVDA",
+    "price": 123.62000274658203,
+    "action": "SELL",
+    "conviction": 0.79,
+    "sentiment": "BEARISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3308,
+    "time": "2026-12-15T05:54:04+00:00",
+    "symbol": "AAPL",
+    "price": 332.6700134277344,
+    "action": "SELL",
+    "conviction": 0.88,
+    "sentiment": "BEARISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3307,
+    "time": "2026-12-15T05:54:03+00:00",
+    "symbol": "ETH/USDT",
+    "price": 1375.56,
+    "action": "SELL",
+    "conviction": 0.771,
+    "sentiment": "BEARISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3306,
+    "time": "2026-12-15T05:54:00+00:00",
+    "symbol": "BTC/USDT",
+    "price": 44442.2,
+    "action": "SELL",
+    "conviction": 0.868,
+    "sentiment": "BEARISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
     "id": 3305,
     "time": "2026-12-14T08:23:20+00:00",
     "symbol": "TCS.NS",
@@ -7,10 +72,10 @@
     "action": "BUY",
     "conviction": 0.207,
     "sentiment": "NEUTRAL",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 2663.89990234375,
+    "fwd_return_pct": 1.668,
+    "correct": true
   },
   {
     "id": 3304,
@@ -46,10 +111,10 @@
     "action": "BUY",
     "conviction": 0.144,
     "sentiment": "NEUTRAL",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 1446.48,
+    "fwd_return_pct": -2.186,
+    "correct": false
   },
   {
     "id": 3301,
@@ -59,10 +124,10 @@
     "action": "BUY",
     "conviction": 0.328,
     "sentiment": "NEUTRAL",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 46702.7,
+    "fwd_return_pct": -2.843,
+    "correct": false
   },
   {
     "id": 3300,
@@ -150,10 +215,10 @@
     "action": "SELL",
     "conviction": 0.6,
     "sentiment": "NEUTRAL",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 123.62000274658203,
+    "fwd_return_pct": -3.066,
+    "correct": true
   },
   {
     "id": 3293,
@@ -163,10 +228,10 @@
     "action": "SELL",
     "conviction": 0.786,
     "sentiment": "BEARISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 332.6700134277344,
+    "fwd_return_pct": -1.766,
+    "correct": true
   },
   {
     "id": 3292,
@@ -2532,71 +2597,6 @@
     "scored": true,
     "exit_price": 348.82000732421875,
     "fwd_return_pct": -1.03,
-    "correct": false
-  },
-  {
-    "id": 3110,
-    "time": "2026-11-19T10:55:13+00:00",
-    "symbol": "ETH/USDT",
-    "price": 1807.03,
-    "action": "BUY",
-    "conviction": 0.469,
-    "sentiment": "BULLISH",
-    "scored": true,
-    "exit_price": 1757.43,
-    "fwd_return_pct": -2.745,
-    "correct": false
-  },
-  {
-    "id": 3109,
-    "time": "2026-11-19T10:55:10+00:00",
-    "symbol": "BTC/USDT",
-    "price": 63883.3,
-    "action": "BUY",
-    "conviction": 0.544,
-    "sentiment": "BULLISH",
-    "scored": true,
-    "exit_price": 62044.0,
-    "fwd_return_pct": -2.879,
-    "correct": false
-  },
-  {
-    "id": 3108,
-    "time": "2026-11-19T02:19:50+00:00",
-    "symbol": "NVDA",
-    "price": 155.4600067138672,
-    "action": "SELL",
-    "conviction": 0.78,
-    "sentiment": "BULLISH",
-    "scored": true,
-    "exit_price": 150.9600067138672,
-    "fwd_return_pct": -2.895,
-    "correct": true
-  },
-  {
-    "id": 3107,
-    "time": "2026-11-19T02:19:49+00:00",
-    "symbol": "AAPL",
-    "price": 351.9100036621094,
-    "action": "BUY",
-    "conviction": 0.417,
-    "sentiment": "BULLISH",
-    "scored": true,
-    "exit_price": 352.45001220703125,
-    "fwd_return_pct": 0.153,
-    "correct": null
-  },
-  {
-    "id": 3106,
-    "time": "2026-11-19T02:19:48+00:00",
-    "symbol": "ETH/USDT",
-    "price": 1774.37,
-    "action": "BUY",
-    "conviction": 0.289,
-    "sentiment": "NEUTRAL",
-    "scored": true,
-    "exit_price": 1749.53,
-    "fwd_return_pct": -1.4,
     "correct": false
   }
 ]
