@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:30:06+00:00",
+  "updated": "2026-12-17T20:09:14+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -12,7 +12,7 @@
     "scored": 3322,
     "directional": 2228,
     "ties": 849,
-    "pending": 12,
+    "pending": 15,
     "hit_rate": 0.506,
     "avg_signal_return_pct": 0.29,
     "sample": 2228,
@@ -103,7 +103,7 @@
   "counts": {
     "predictions": 200,
     "scored": 3322,
-    "pending": 12
+    "pending": 15
   },
   "billing": {
     "model": "claude-opus-4-8",
