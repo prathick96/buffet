@@ -1,5 +1,31 @@
 [
   {
+    "id": 3368,
+    "time": "2026-12-19T23:39:02+00:00",
+    "symbol": "ETH/USDT",
+    "price": 1563.98,
+    "action": "BUY",
+    "conviction": 0.479,
+    "sentiment": "BULLISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3367,
+    "time": "2026-12-19T23:39:00+00:00",
+    "symbol": "BTC/USDT",
+    "price": 47110.6,
+    "action": "BUY",
+    "conviction": 0.216,
+    "sentiment": "BULLISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
     "id": 3366,
     "time": "2026-12-19T20:53:45+00:00",
     "symbol": "ETH/USDT",
@@ -202,10 +228,10 @@
     "action": "BUY",
     "conviction": 0.717,
     "sentiment": "BULLISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 1563.34,
+    "fwd_return_pct": 3.344,
+    "correct": true
   },
   {
     "id": 3350,
@@ -215,10 +241,10 @@
     "action": "BUY",
     "conviction": 0.479,
     "sentiment": "BULLISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 47168.8,
+    "fwd_return_pct": 3.311,
+    "correct": true
   },
   {
     "id": 3349,
@@ -2572,31 +2598,5 @@
     "exit_price": 2545.60009765625,
     "fwd_return_pct": 1.576,
     "correct": true
-  },
-  {
-    "id": 3168,
-    "time": "2026-11-25T04:41:50+00:00",
-    "symbol": "ETH/USDT",
-    "price": 1658.97,
-    "action": "SELL",
-    "conviction": 0.637,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 1702.25,
-    "fwd_return_pct": 2.609,
-    "correct": false
-  },
-  {
-    "id": 3167,
-    "time": "2026-11-25T04:41:47+00:00",
-    "symbol": "BTC/USDT",
-    "price": 59065.7,
-    "action": "SELL",
-    "conviction": 0.701,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 60994.4,
-    "fwd_return_pct": 3.265,
-    "correct": false
   }
 ]
