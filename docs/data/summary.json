@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:32:50+00:00",
+  "updated": "2026-12-19T01:47:32+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,31 +9,31 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3336,
-    "directional": 2236,
+    "scored": 3338,
+    "directional": 2238,
     "ties": 855,
-    "pending": 15,
+    "pending": 17,
     "hit_rate": 0.507,
-    "avg_signal_return_pct": 0.301,
-    "sample": 2236,
+    "avg_signal_return_pct": 0.296,
+    "sample": 2238,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3336,
-      "directional": 2238,
+      "scored": 3338,
+      "directional": 2240,
       "ties": 1098,
-      "hit_rate": 0.508,
-      "avg_signal_return_pct": 0.303
+      "hit_rate": 0.507,
+      "avg_signal_return_pct": 0.298
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3313,
-      "directional": 2657,
+      "scored": 3315,
+      "directional": 2659,
       "ties": 656,
       "hit_rate": 0.489,
-      "avg_signal_return_pct": 0.23
+      "avg_signal_return_pct": 0.223
     },
     "604800": {
       "horizon_days": 7.0,
@@ -57,20 +57,20 @@
     {
       "symbol": "BTC/USDT",
       "horizon_days": 1.0,
-      "n": 865,
+      "n": 866,
       "wins": 446,
-      "hit_shrunk": 0.5154,
-      "avg_signed_return_pct": 0.324,
-      "multiplier": 0.577
+      "hit_shrunk": 0.5148,
+      "avg_signed_return_pct": 0.32,
+      "multiplier": 0.574
     },
     {
       "symbol": "ETH/USDT",
       "horizon_days": 1.0,
-      "n": 862,
+      "n": 863,
       "wins": 429,
-      "hit_shrunk": 0.4977,
-      "avg_signed_return_pct": 0.327,
-      "multiplier": 0.4886
+      "hit_shrunk": 0.4971,
+      "avg_signed_return_pct": 0.319,
+      "multiplier": 0.4857
     },
     {
       "symbol": "NVDA",
@@ -102,8 +102,8 @@
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3336,
-    "pending": 15
+    "scored": 3338,
+    "pending": 17
   },
   "billing": {
     "model": "claude-opus-4-8",
