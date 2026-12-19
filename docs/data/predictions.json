@@ -1,5 +1,31 @@
 [
   {
+    "id": 3366,
+    "time": "2026-12-19T20:53:45+00:00",
+    "symbol": "ETH/USDT",
+    "price": 1550.32,
+    "action": "SELL",
+    "conviction": 0.21,
+    "sentiment": "NEUTRAL",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3365,
+    "time": "2026-12-19T20:53:42+00:00",
+    "symbol": "BTC/USDT",
+    "price": 47038.4,
+    "action": "SELL",
+    "conviction": 0.099,
+    "sentiment": "NEUTRAL",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
     "id": 3364,
     "time": "2026-12-19T17:58:48+00:00",
     "symbol": "ETH/USDT",
@@ -241,10 +267,10 @@
     "action": "BUY",
     "conviction": 0.967,
     "sentiment": "BULLISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 1545.12,
+    "fwd_return_pct": 2.537,
+    "correct": true
   },
   {
     "id": 3345,
@@ -254,10 +280,10 @@
     "action": "BUY",
     "conviction": 0.959,
     "sentiment": "BULLISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 46873.9,
+    "fwd_return_pct": 1.974,
+    "correct": true
   },
   {
     "id": 3344,
@@ -2571,32 +2597,6 @@
     "scored": true,
     "exit_price": 60994.4,
     "fwd_return_pct": 3.265,
-    "correct": false
-  },
-  {
-    "id": 3166,
-    "time": "2026-11-24T21:43:36+00:00",
-    "symbol": "NVDA",
-    "price": 155.3800048828125,
-    "action": "SELL",
-    "conviction": 0.412,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 143.80999755859375,
-    "fwd_return_pct": -7.446,
-    "correct": true
-  },
-  {
-    "id": 3165,
-    "time": "2026-11-24T21:43:36+00:00",
-    "symbol": "AAPL",
-    "price": 354.07000732421875,
-    "action": "BUY",
-    "conviction": 0.614,
-    "sentiment": "BULLISH",
-    "scored": true,
-    "exit_price": 350.2312927246094,
-    "fwd_return_pct": -1.084,
     "correct": false
   }
 ]
