@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:51:13+00:00",
+  "updated": "2026-12-20T08:53:04+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,36 +9,36 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3351,
-    "directional": 2249,
-    "ties": 857,
+    "scored": 3353,
+    "directional": 2250,
+    "ties": 858,
     "pending": 19,
     "hit_rate": 0.506,
     "avg_signal_return_pct": 0.285,
-    "sample": 2249,
+    "sample": 2250,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3351,
-      "directional": 2251,
-      "ties": 1100,
+      "scored": 3353,
+      "directional": 2252,
+      "ties": 1101,
       "hit_rate": 0.507,
       "avg_signal_return_pct": 0.287
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3321,
-      "directional": 2665,
+      "scored": 3323,
+      "directional": 2667,
       "ties": 656,
       "hit_rate": 0.489,
-      "avg_signal_return_pct": 0.229
+      "avg_signal_return_pct": 0.234
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3297,
-      "directional": 2699,
+      "scored": 3299,
+      "directional": 2701,
       "ties": 598,
       "hit_rate": 0.496,
       "avg_signal_return_pct": 0.434
@@ -57,11 +57,11 @@
     {
       "symbol": "BTC/USDT",
       "horizon_days": 1.0,
-      "n": 870,
+      "n": 871,
       "wins": 448,
-      "hit_shrunk": 0.5147,
-      "avg_signed_return_pct": 0.31,
-      "multiplier": 0.5737
+      "hit_shrunk": 0.5142,
+      "avg_signed_return_pct": 0.309,
+      "multiplier": 0.5708
     },
     {
       "symbol": "ETH/USDT",
@@ -102,7 +102,7 @@
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3351,
+    "scored": 3353,
     "pending": 19
   },
   "billing": {
