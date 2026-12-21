@@ -1,5 +1,146 @@
 [
   {
+    "time": "2026-12-21T08:05:08+00:00",
+    "kind": "cycle",
+    "symbol": "-",
+    "detail": {
+      "symbols": 6,
+      "captured": 3,
+      "dups": 2,
+      "scored": 6,
+      "hz_scored": 18,
+      "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return",
+      "llm_symbols": 0,
+      "model": "claude-opus-4-8",
+      "calibration": {
+        "AAPL": {
+          "n": 150,
+          "hit_shrunk": 0.4383,
+          "avg_signed_return_pct": -0.446,
+          "multiplier": 0.25
+        },
+        "NVDA": {
+          "n": 157,
+          "hit_shrunk": 0.5385,
+          "avg_signed_return_pct": 0.674,
+          "multiplier": 0.6923
+        },
+        "TCS.NS": {
+          "n": 205,
+          "hit_shrunk": 0.5392,
+          "avg_signed_return_pct": 0.364,
+          "multiplier": 0.6959
+        },
+        "BTC/USDT": {
+          "n": 875,
+          "hit_shrunk": 0.5152,
+          "avg_signed_return_pct": 0.311,
+          "multiplier": 0.5761
+        },
+        "ETH/USDT": {
+          "n": 870,
+          "hit_shrunk": 0.4977,
+          "avg_signed_return_pct": 0.306,
+          "multiplier": 0.4887
+        },
+        "RELIANCE.BO": {
+          "n": 3,
+          "hit_shrunk": 0.5333,
+          "avg_signed_return_pct": 0.445,
+          "multiplier": 0.5
+        }
+      }
+    }
+  },
+  {
+    "time": "2026-12-21T08:05:03+00:00",
+    "kind": "signal",
+    "symbol": "TCS.NS",
+    "detail": {
+      "symbol": "TCS.NS",
+      "exchange": "NSE",
+      "currency": "INR",
+      "price": 2512.699951171875,
+      "action": "SELL",
+      "conviction": 0.0,
+      "sentiment": "BEARISH",
+      "brain": "heuristic",
+      "captured": true
+    }
+  },
+  {
+    "time": "2026-12-21T08:05:02+00:00",
+    "kind": "error",
+    "symbol": "RELIANCE.BO",
+    "detail": {
+      "error": "ValueError: need at least 2 bars of data"
+    }
+  },
+  {
+    "time": "2026-12-21T08:05:02+00:00",
+    "kind": "signal",
+    "symbol": "NVDA",
+    "detail": {
+      "symbol": "NVDA",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "price": 141.22000122070312,
+      "action": "BUY",
+      "conviction": 1.0,
+      "sentiment": "BULLISH",
+      "brain": "heuristic",
+      "captured": false
+    }
+  },
+  {
+    "time": "2026-12-21T08:05:02+00:00",
+    "kind": "signal",
+    "symbol": "AAPL",
+    "detail": {
+      "symbol": "AAPL",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "price": 337.760009765625,
+      "action": "SELL",
+      "conviction": 0.355,
+      "sentiment": "BEARISH",
+      "brain": "heuristic",
+      "captured": false
+    }
+  },
+  {
+    "time": "2026-12-21T08:05:00+00:00",
+    "kind": "signal",
+    "symbol": "ETH/USDT",
+    "detail": {
+      "symbol": "ETH/USDT",
+      "exchange": "kraken",
+      "currency": "USD",
+      "price": 1520.75,
+      "action": "BUY",
+      "conviction": 0.252,
+      "sentiment": "NEUTRAL",
+      "brain": "heuristic",
+      "captured": true
+    }
+  },
+  {
+    "time": "2026-12-21T08:04:57+00:00",
+    "kind": "signal",
+    "symbol": "BTC/USDT",
+    "detail": {
+      "symbol": "BTC/USDT",
+      "exchange": "kraken",
+      "currency": "USD",
+      "price": 45945.5,
+      "action": "BUY",
+      "conviction": 0.156,
+      "sentiment": "NEUTRAL",
+      "brain": "heuristic",
+      "captured": true
+    }
+  },
+  {
     "time": "2026-12-21T01:47:32+00:00",
     "kind": "cycle",
     "symbol": "-",
@@ -3885,147 +4026,6 @@
   },
   {
     "time": "2026-12-13T03:32:54+00:00",
-    "kind": "signal",
-    "symbol": "NVDA",
-    "detail": {
-      "symbol": "NVDA",
-      "exchange": "NASDAQ",
-      "currency": "USD",
-      "price": 127.52999877929688,
-      "action": "SELL",
-      "conviction": 0.0,
-      "sentiment": "BEARISH",
-      "brain": "heuristic",
-      "captured": false
-    }
-  },
-  {
-    "time": "2026-12-13T03:32:54+00:00",
-    "kind": "signal",
-    "symbol": "AAPL",
-    "detail": {
-      "symbol": "AAPL",
-      "exchange": "NASDAQ",
-      "currency": "USD",
-      "price": 338.6499938964844,
-      "action": "SELL",
-      "conviction": 0.0,
-      "sentiment": "BEARISH",
-      "brain": "heuristic",
-      "captured": false
-    }
-  },
-  {
-    "time": "2026-12-13T03:32:53+00:00",
-    "kind": "signal",
-    "symbol": "ETH/USDT",
-    "detail": {
-      "symbol": "ETH/USDT",
-      "exchange": "kraken",
-      "currency": "USD",
-      "price": 1475.56,
-      "action": "BUY",
-      "conviction": 0.62,
-      "sentiment": "BULLISH",
-      "brain": "heuristic",
-      "captured": true
-    }
-  },
-  {
-    "time": "2026-12-13T03:32:50+00:00",
-    "kind": "signal",
-    "symbol": "BTC/USDT",
-    "detail": {
-      "symbol": "BTC/USDT",
-      "exchange": "kraken",
-      "currency": "USD",
-      "price": 48121.5,
-      "action": "BUY",
-      "conviction": 0.538,
-      "sentiment": "BULLISH",
-      "brain": "heuristic",
-      "captured": true
-    }
-  },
-  {
-    "time": "2026-12-12T11:37:07+00:00",
-    "kind": "cycle",
-    "symbol": "-",
-    "detail": {
-      "symbols": 6,
-      "captured": 3,
-      "dups": 2,
-      "scored": 3,
-      "hz_scored": 11,
-      "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return",
-      "llm_symbols": 0,
-      "model": "claude-opus-4-8",
-      "calibration": {
-        "AAPL": {
-          "n": 146,
-          "hit_shrunk": 0.4367,
-          "avg_signed_return_pct": -0.44,
-          "multiplier": 0.25
-        },
-        "NVDA": {
-          "n": 150,
-          "hit_shrunk": 0.537,
-          "avg_signed_return_pct": 0.739,
-          "multiplier": 0.6852
-        },
-        "TCS.NS": {
-          "n": 195,
-          "hit_shrunk": 0.5459,
-          "avg_signed_return_pct": 0.401,
-          "multiplier": 0.7295
-        },
-        "BTC/USDT": {
-          "n": 857,
-          "hit_shrunk": 0.5167,
-          "avg_signed_return_pct": 0.323,
-          "multiplier": 0.5834
-        },
-        "ETH/USDT": {
-          "n": 853,
-          "hit_shrunk": 0.4971,
-          "avg_signed_return_pct": 0.326,
-          "multiplier": 0.4855
-        },
-        "RELIANCE.BO": {
-          "n": 3,
-          "hit_shrunk": 0.5333,
-          "avg_signed_return_pct": 0.445,
-          "multiplier": 0.5
-        }
-      }
-    }
-  },
-  {
-    "time": "2026-12-12T11:37:02+00:00",
-    "kind": "signal",
-    "symbol": "TCS.NS",
-    "detail": {
-      "symbol": "TCS.NS",
-      "exchange": "NSE",
-      "currency": "INR",
-      "price": 2646.60009765625,
-      "action": "BUY",
-      "conviction": 1.0,
-      "sentiment": "BULLISH",
-      "brain": "heuristic",
-      "captured": true
-    }
-  },
-  {
-    "time": "2026-12-12T11:37:01+00:00",
-    "kind": "error",
-    "symbol": "RELIANCE.BO",
-    "detail": {
-      "error": "ValueError: need at least 2 bars of data"
-    }
-  },
-  {
-    "time": "2026-12-12T11:37:01+00:00",
     "kind": "signal",
     "symbol": "NVDA",
     "detail": {

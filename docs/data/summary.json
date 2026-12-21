@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T01:47:32+00:00",
+  "updated": "2026-12-21T08:05:08+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,39 +9,39 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3361,
-    "directional": 2253,
-    "ties": 863,
-    "pending": 19,
-    "hit_rate": 0.506,
-    "avg_signal_return_pct": 0.283,
-    "sample": 2253,
+    "scored": 3367,
+    "directional": 2258,
+    "ties": 864,
+    "pending": 16,
+    "hit_rate": 0.507,
+    "avg_signal_return_pct": 0.287,
+    "sample": 2258,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3361,
-      "directional": 2255,
-      "ties": 1106,
-      "hit_rate": 0.506,
-      "avg_signal_return_pct": 0.285
+      "scored": 3367,
+      "directional": 2260,
+      "ties": 1107,
+      "hit_rate": 0.508,
+      "avg_signal_return_pct": 0.289
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3329,
-      "directional": 2673,
-      "ties": 656,
+      "scored": 3337,
+      "directional": 2679,
+      "ties": 658,
       "hit_rate": 0.489,
-      "avg_signal_return_pct": 0.232
+      "avg_signal_return_pct": 0.23
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3301,
-      "directional": 2703,
+      "scored": 3305,
+      "directional": 2707,
       "ties": 598,
       "hit_rate": 0.496,
-      "avg_signal_return_pct": 0.435
+      "avg_signal_return_pct": 0.436
     }
   },
   "calibration": [
@@ -57,20 +57,20 @@
     {
       "symbol": "BTC/USDT",
       "horizon_days": 1.0,
-      "n": 873,
-      "wins": 449,
-      "hit_shrunk": 0.5141,
-      "avg_signed_return_pct": 0.307,
-      "multiplier": 0.5706
+      "n": 875,
+      "wins": 451,
+      "hit_shrunk": 0.5152,
+      "avg_signed_return_pct": 0.311,
+      "multiplier": 0.5761
     },
     {
       "symbol": "ETH/USDT",
       "horizon_days": 1.0,
-      "n": 868,
-      "wins": 431,
-      "hit_shrunk": 0.4966,
-      "avg_signed_return_pct": 0.301,
-      "multiplier": 0.483
+      "n": 870,
+      "wins": 433,
+      "hit_shrunk": 0.4977,
+      "avg_signed_return_pct": 0.306,
+      "multiplier": 0.4887
     },
     {
       "symbol": "NVDA",
@@ -93,17 +93,17 @@
     {
       "symbol": "TCS.NS",
       "horizon_days": 1.0,
-      "n": 204,
-      "wins": 110,
-      "hit_shrunk": 0.537,
-      "avg_signed_return_pct": 0.361,
-      "multiplier": 0.6852
+      "n": 205,
+      "wins": 111,
+      "hit_shrunk": 0.5392,
+      "avg_signed_return_pct": 0.364,
+      "multiplier": 0.6959
     }
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3361,
-    "pending": 19
+    "scored": 3367,
+    "pending": 16
   },
   "billing": {
     "model": "claude-opus-4-8",
