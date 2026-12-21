@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:57:34+00:00",
+  "updated": "2026-12-21T01:47:32+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,31 +9,31 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3359,
-    "directional": 2251,
+    "scored": 3361,
+    "directional": 2253,
     "ties": 863,
     "pending": 19,
     "hit_rate": 0.506,
-    "avg_signal_return_pct": 0.285,
-    "sample": 2251,
+    "avg_signal_return_pct": 0.283,
+    "sample": 2253,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3359,
-      "directional": 2253,
+      "scored": 3361,
+      "directional": 2255,
       "ties": 1106,
-      "hit_rate": 0.507,
-      "avg_signal_return_pct": 0.287
+      "hit_rate": 0.506,
+      "avg_signal_return_pct": 0.285
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3327,
-      "directional": 2671,
+      "scored": 3329,
+      "directional": 2673,
       "ties": 656,
       "hit_rate": 0.489,
-      "avg_signal_return_pct": 0.236
+      "avg_signal_return_pct": 0.232
     },
     "604800": {
       "horizon_days": 7.0,
@@ -57,20 +57,20 @@
     {
       "symbol": "BTC/USDT",
       "horizon_days": 1.0,
-      "n": 872,
+      "n": 873,
       "wins": 449,
-      "hit_shrunk": 0.5147,
-      "avg_signed_return_pct": 0.309,
-      "multiplier": 0.5735
+      "hit_shrunk": 0.5141,
+      "avg_signed_return_pct": 0.307,
+      "multiplier": 0.5706
     },
     {
       "symbol": "ETH/USDT",
       "horizon_days": 1.0,
-      "n": 867,
+      "n": 868,
       "wins": 431,
-      "hit_shrunk": 0.4972,
-      "avg_signed_return_pct": 0.303,
-      "multiplier": 0.4858
+      "hit_shrunk": 0.4966,
+      "avg_signed_return_pct": 0.301,
+      "multiplier": 0.483
     },
     {
       "symbol": "NVDA",
@@ -102,7 +102,7 @@
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3359,
+    "scored": 3361,
     "pending": 19
   },
   "billing": {
