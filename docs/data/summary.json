@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:11:39+00:00",
+  "updated": "2026-12-22T16:19:42+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,39 +9,39 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3385,
-    "directional": 2274,
-    "ties": 866,
+    "scored": 3389,
+    "directional": 2276,
+    "ties": 868,
     "pending": 12,
     "hit_rate": 0.507,
-    "avg_signal_return_pct": 0.285,
-    "sample": 2274,
+    "avg_signal_return_pct": 0.281,
+    "sample": 2276,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3385,
-      "directional": 2276,
-      "ties": 1109,
-      "hit_rate": 0.508,
-      "avg_signal_return_pct": 0.287
+      "scored": 3389,
+      "directional": 2278,
+      "ties": 1111,
+      "hit_rate": 0.507,
+      "avg_signal_return_pct": 0.282
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3362,
-      "directional": 2702,
+      "scored": 3364,
+      "directional": 2704,
       "ties": 660,
       "hit_rate": 0.486,
       "avg_signal_return_pct": 0.201
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3311,
-      "directional": 2713,
+      "scored": 3313,
+      "directional": 2715,
       "ties": 598,
       "hit_rate": 0.495,
-      "avg_signal_return_pct": 0.422
+      "avg_signal_return_pct": 0.415
     }
   },
   "calibration": [
@@ -75,11 +75,11 @@
     {
       "symbol": "NVDA",
       "horizon_days": 1.0,
-      "n": 158,
+      "n": 160,
       "wins": 86,
-      "hit_shrunk": 0.5412,
-      "avg_signed_return_pct": 0.683,
-      "multiplier": 0.7059
+      "hit_shrunk": 0.5349,
+      "avg_signed_return_pct": 0.617,
+      "multiplier": 0.6744
     },
     {
       "symbol": "RELIANCE.BO",
@@ -102,7 +102,7 @@
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3385,
+    "scored": 3389,
     "pending": 12
   },
   "billing": {
