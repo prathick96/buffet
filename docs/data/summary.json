@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T02:03:33+00:00",
+  "updated": "2026-12-24T09:38:56+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,39 +9,39 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3407,
-    "directional": 2287,
-    "ties": 875,
-    "pending": 15,
-    "hit_rate": 0.505,
-    "avg_signal_return_pct": 0.269,
-    "sample": 2287,
+    "scored": 3413,
+    "directional": 2290,
+    "ties": 876,
+    "pending": 14,
+    "hit_rate": 0.506,
+    "avg_signal_return_pct": 0.272,
+    "sample": 2290,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3407,
-      "directional": 2289,
-      "ties": 1118,
-      "hit_rate": 0.506,
-      "avg_signal_return_pct": 0.271
+      "scored": 3413,
+      "directional": 2292,
+      "ties": 1121,
+      "hit_rate": 0.507,
+      "avg_signal_return_pct": 0.274
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3382,
-      "directional": 2719,
+      "scored": 3386,
+      "directional": 2723,
       "ties": 663,
-      "hit_rate": 0.486,
-      "avg_signal_return_pct": 0.202
+      "hit_rate": 0.487,
+      "avg_signal_return_pct": 0.205
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3327,
-      "directional": 2729,
+      "scored": 3331,
+      "directional": 2733,
       "ties": 598,
-      "hit_rate": 0.494,
-      "avg_signal_return_pct": 0.404
+      "hit_rate": 0.495,
+      "avg_signal_return_pct": 0.411
     }
   },
   "calibration": [
@@ -75,11 +75,11 @@
     {
       "symbol": "NVDA",
       "horizon_days": 1.0,
-      "n": 161,
-      "wins": 86,
-      "hit_shrunk": 0.5318,
-      "avg_signed_return_pct": 0.59,
-      "multiplier": 0.659
+      "n": 162,
+      "wins": 87,
+      "hit_shrunk": 0.5345,
+      "avg_signed_return_pct": 0.613,
+      "multiplier": 0.6724
     },
     {
       "symbol": "RELIANCE.BO",
@@ -93,17 +93,17 @@
     {
       "symbol": "TCS.NS",
       "horizon_days": 1.0,
-      "n": 208,
-      "wins": 113,
-      "hit_shrunk": 0.5409,
-      "avg_signed_return_pct": 0.363,
-      "multiplier": 0.7045
+      "n": 210,
+      "wins": 115,
+      "hit_shrunk": 0.545,
+      "avg_signed_return_pct": 0.37,
+      "multiplier": 0.7252
     }
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3407,
-    "pending": 15
+    "scored": 3413,
+    "pending": 14
   },
   "billing": {
     "model": "claude-opus-4-8",
