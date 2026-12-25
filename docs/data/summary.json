@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:59:22+00:00",
+  "updated": "2026-12-25T08:39:02+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,49 +9,49 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3421,
-    "directional": 2297,
-    "ties": 877,
+    "scored": 3426,
+    "directional": 2299,
+    "ties": 878,
     "pending": 17,
     "hit_rate": 0.507,
     "avg_signal_return_pct": 0.271,
-    "sample": 2297,
+    "sample": 2299,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3421,
-      "directional": 2299,
-      "ties": 1122,
-      "hit_rate": 0.507,
+      "scored": 3426,
+      "directional": 2301,
+      "ties": 1125,
+      "hit_rate": 0.508,
       "avg_signal_return_pct": 0.273
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3396,
-      "directional": 2730,
+      "scored": 3398,
+      "directional": 2732,
       "ties": 666,
-      "hit_rate": 0.487,
-      "avg_signal_return_pct": 0.195
+      "hit_rate": 0.486,
+      "avg_signal_return_pct": 0.187
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3341,
-      "directional": 2743,
+      "scored": 3343,
+      "directional": 2745,
       "ties": 598,
-      "hit_rate": 0.495,
-      "avg_signal_return_pct": 0.402
+      "hit_rate": 0.494,
+      "avg_signal_return_pct": 0.394
     }
   },
   "calibration": [
     {
       "symbol": "AAPL",
       "horizon_days": 1.0,
-      "n": 155,
-      "wins": 67,
-      "hit_shrunk": 0.4371,
-      "avg_signed_return_pct": -0.443,
+      "n": 156,
+      "wins": 68,
+      "hit_shrunk": 0.4405,
+      "avg_signed_return_pct": -0.434,
       "multiplier": 0.25
     },
     {
@@ -93,16 +93,16 @@
     {
       "symbol": "TCS.NS",
       "horizon_days": 1.0,
-      "n": 210,
-      "wins": 115,
-      "hit_shrunk": 0.545,
-      "avg_signed_return_pct": 0.37,
-      "multiplier": 0.7252
+      "n": 211,
+      "wins": 116,
+      "hit_shrunk": 0.5471,
+      "avg_signed_return_pct": 0.373,
+      "multiplier": 0.7354
     }
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3421,
+    "scored": 3426,
     "pending": 17
   },
   "billing": {
