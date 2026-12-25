@@ -1,5 +1,57 @@
 [
   {
+    "id": 3438,
+    "time": "2026-12-25T01:59:16+00:00",
+    "symbol": "NVDA",
+    "price": 140.80999755859375,
+    "action": "BUY",
+    "conviction": 0.7,
+    "sentiment": "NEUTRAL",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3437,
+    "time": "2026-12-25T01:59:16+00:00",
+    "symbol": "AAPL",
+    "price": 342.42999267578125,
+    "action": "BUY",
+    "conviction": 0.765,
+    "sentiment": "BULLISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3436,
+    "time": "2026-12-25T01:59:14+00:00",
+    "symbol": "ETH/USDT",
+    "price": 1570.64,
+    "action": "BUY",
+    "conviction": 0.684,
+    "sentiment": "BULLISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3435,
+    "time": "2026-12-25T01:59:12+00:00",
+    "symbol": "BTC/USDT",
+    "price": 49551.1,
+    "action": "BUY",
+    "conviction": 0.726,
+    "sentiment": "BULLISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
     "id": 3434,
     "time": "2026-12-24T21:44:47+00:00",
     "symbol": "TCS.NS",
@@ -2545,58 +2597,6 @@
     "scored": true,
     "exit_price": 349.4599914550781,
     "fwd_return_pct": 0.565,
-    "correct": false
-  },
-  {
-    "id": 3238,
-    "time": "2026-12-04T15:31:22+00:00",
-    "symbol": "ETH/USDT",
-    "price": 1552.99,
-    "action": "SELL",
-    "conviction": 0.488,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 1287.9,
-    "fwd_return_pct": -17.07,
-    "correct": true
-  },
-  {
-    "id": 3237,
-    "time": "2026-12-04T15:31:20+00:00",
-    "symbol": "BTC/USDT",
-    "price": 50832.6,
-    "action": "SELL",
-    "conviction": 0.595,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 42266.5,
-    "fwd_return_pct": -16.852,
-    "correct": true
-  },
-  {
-    "id": 3236,
-    "time": "2026-12-04T06:55:07+00:00",
-    "symbol": "TCS.NS",
-    "price": 2538.800048828125,
-    "action": "BUY",
-    "conviction": 0.183,
-    "sentiment": "NEUTRAL",
-    "scored": true,
-    "exit_price": 2664.60009765625,
-    "fwd_return_pct": 4.955,
-    "correct": true
-  },
-  {
-    "id": 3235,
-    "time": "2026-12-04T06:55:07+00:00",
-    "symbol": "NVDA",
-    "price": 150.57000732421875,
-    "action": "BUY",
-    "conviction": 0.27,
-    "sentiment": "NEUTRAL",
-    "scored": true,
-    "exit_price": 137.52000427246094,
-    "fwd_return_pct": -8.667,
     "correct": false
   }
 ]
