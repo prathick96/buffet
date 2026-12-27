@@ -1,5 +1,31 @@
 [
   {
+    "id": 3465,
+    "time": "2026-12-27T21:41:32+00:00",
+    "symbol": "ETH/USDT",
+    "price": 1584.08,
+    "action": "SELL",
+    "conviction": 0.586,
+    "sentiment": "BEARISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3464,
+    "time": "2026-12-27T21:41:29+00:00",
+    "symbol": "BTC/USDT",
+    "price": 49570.1,
+    "action": "SELL",
+    "conviction": 0.538,
+    "sentiment": "BEARISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
     "id": 3463,
     "time": "2026-12-27T17:11:40+00:00",
     "symbol": "ETH/USDT",
@@ -111,10 +137,10 @@
     "action": "SELL",
     "conviction": 0.001,
     "sentiment": "NEUTRAL",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 1608.38,
+    "fwd_return_pct": 2.011,
+    "correct": false
   },
   {
     "id": 3454,
@@ -124,10 +150,10 @@
     "action": "BUY",
     "conviction": 0.329,
     "sentiment": "BULLISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 50222.9,
+    "fwd_return_pct": 1.605,
+    "correct": true
   },
   {
     "id": 3453,
@@ -2572,31 +2598,5 @@
     "exit_price": 2664.60009765625,
     "fwd_return_pct": 4.658,
     "correct": true
-  },
-  {
-    "id": 3265,
-    "time": "2026-12-08T00:11:04+00:00",
-    "symbol": "NVDA",
-    "price": 130.8699951171875,
-    "action": "SELL",
-    "conviction": 0.79,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 129.86000061035156,
-    "fwd_return_pct": -0.772,
-    "correct": null
-  },
-  {
-    "id": 3264,
-    "time": "2026-12-08T00:11:03+00:00",
-    "symbol": "AAPL",
-    "price": 349.4599914550781,
-    "action": "SELL",
-    "conviction": 0.321,
-    "sentiment": "NEUTRAL",
-    "scored": true,
-    "exit_price": 354.04998779296875,
-    "fwd_return_pct": 1.313,
-    "correct": false
   }
 ]
