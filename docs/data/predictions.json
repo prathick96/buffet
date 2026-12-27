@@ -1,5 +1,31 @@
 [
   {
+    "id": 3459,
+    "time": "2026-12-27T03:26:06+00:00",
+    "symbol": "ETH/USDT",
+    "price": 1578.19,
+    "action": "SELL",
+    "conviction": 0.022,
+    "sentiment": "NEUTRAL",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3458,
+    "time": "2026-12-27T03:26:04+00:00",
+    "symbol": "BTC/USDT",
+    "price": 49255.3,
+    "action": "SELL",
+    "conviction": 0.104,
+    "sentiment": "NEUTRAL",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
     "id": 3457,
     "time": "2026-12-26T23:14:13+00:00",
     "symbol": "ETH/USDT",
@@ -111,10 +137,10 @@
     "action": "BUY",
     "conviction": 0.522,
     "sentiment": "BULLISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 1580.5,
+    "fwd_return_pct": -0.707,
+    "correct": false
   },
   {
     "id": 3448,
@@ -124,10 +150,10 @@
     "action": "BUY",
     "conviction": 0.556,
     "sentiment": "BULLISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 49282.9,
+    "fwd_return_pct": -1.489,
+    "correct": false
   },
   {
     "id": 3447,
@@ -2572,31 +2598,5 @@
     "exit_price": 1449.29,
     "fwd_return_pct": -2.59,
     "correct": false
-  },
-  {
-    "id": 3259,
-    "time": "2026-12-07T10:44:49+00:00",
-    "symbol": "BTC/USDT",
-    "price": 47628.1,
-    "action": "SELL",
-    "conviction": 0.327,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 47553.1,
-    "fwd_return_pct": -0.157,
-    "correct": null
-  },
-  {
-    "id": 3258,
-    "time": "2026-12-07T01:36:21+00:00",
-    "symbol": "ETH/USDT",
-    "price": 1434.68,
-    "action": "SELL",
-    "conviction": 0.41,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 1429.25,
-    "fwd_return_pct": -0.378,
-    "correct": null
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:14:22+00:00",
+  "updated": "2026-12-27T03:26:14+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,39 +9,39 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3440,
-    "directional": 2307,
+    "scored": 3442,
+    "directional": 2309,
     "ties": 882,
     "pending": 17,
     "hit_rate": 0.506,
-    "avg_signal_return_pct": 0.267,
-    "sample": 2307,
+    "avg_signal_return_pct": 0.266,
+    "sample": 2309,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3440,
-      "directional": 2309,
+      "scored": 3442,
+      "directional": 2311,
       "ties": 1131,
-      "hit_rate": 0.507,
-      "avg_signal_return_pct": 0.269
+      "hit_rate": 0.506,
+      "avg_signal_return_pct": 0.268
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3410,
+      "scored": 3412,
       "directional": 2742,
-      "ties": 668,
+      "ties": 670,
       "hit_rate": 0.488,
       "avg_signal_return_pct": 0.199
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3361,
-      "directional": 2761,
+      "scored": 3363,
+      "directional": 2763,
       "ties": 600,
-      "hit_rate": 0.495,
-      "avg_signal_return_pct": 0.395
+      "hit_rate": 0.494,
+      "avg_signal_return_pct": 0.392
     }
   },
   "calibration": [
@@ -57,20 +57,20 @@
     {
       "symbol": "BTC/USDT",
       "horizon_days": 1.0,
-      "n": 891,
+      "n": 892,
       "wins": 457,
-      "hit_shrunk": 0.5127,
-      "avg_signed_return_pct": 0.284,
-      "multiplier": 0.5637
+      "hit_shrunk": 0.5122,
+      "avg_signed_return_pct": 0.282,
+      "multiplier": 0.5608
     },
     {
       "symbol": "ETH/USDT",
       "horizon_days": 1.0,
-      "n": 885,
+      "n": 886,
       "wins": 439,
-      "hit_shrunk": 0.4961,
-      "avg_signed_return_pct": 0.284,
-      "multiplier": 0.4805
+      "hit_shrunk": 0.4955,
+      "avg_signed_return_pct": 0.283,
+      "multiplier": 0.4777
     },
     {
       "symbol": "NVDA",
@@ -102,7 +102,7 @@
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3440,
+    "scored": 3442,
     "pending": 17
   },
   "billing": {
