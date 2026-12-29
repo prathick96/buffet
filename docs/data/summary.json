@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:50:54+00:00",
+  "updated": "2026-12-29T19:24:13+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,39 +9,39 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3471,
-    "directional": 2329,
-    "ties": 891,
-    "pending": 10,
+    "scored": 3473,
+    "directional": 2330,
+    "ties": 892,
+    "pending": 13,
     "hit_rate": 0.505,
-    "avg_signal_return_pct": 0.259,
-    "sample": 2329,
+    "avg_signal_return_pct": 0.258,
+    "sample": 2330,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3471,
-      "directional": 2331,
-      "ties": 1140,
+      "scored": 3473,
+      "directional": 2332,
+      "ties": 1141,
       "hit_rate": 0.505,
       "avg_signal_return_pct": 0.26
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3451,
-      "directional": 2768,
+      "scored": 3455,
+      "directional": 2772,
       "ties": 683,
       "hit_rate": 0.488,
-      "avg_signal_return_pct": 0.199
+      "avg_signal_return_pct": 0.198
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3400,
-      "directional": 2794,
+      "scored": 3406,
+      "directional": 2800,
       "ties": 606,
-      "hit_rate": 0.494,
-      "avg_signal_return_pct": 0.366
+      "hit_rate": 0.495,
+      "avg_signal_return_pct": 0.372
     }
   },
   "calibration": [
@@ -75,11 +75,11 @@
     {
       "symbol": "NVDA",
       "horizon_days": 1.0,
-      "n": 163,
+      "n": 164,
       "wins": 88,
-      "hit_shrunk": 0.5371,
-      "avg_signed_return_pct": 0.638,
-      "multiplier": 0.6857
+      "hit_shrunk": 0.5341,
+      "avg_signed_return_pct": 0.624,
+      "multiplier": 0.6705
     },
     {
       "symbol": "RELIANCE.BO",
@@ -102,8 +102,8 @@
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3471,
-    "pending": 10
+    "scored": 3473,
+    "pending": 13
   },
   "billing": {
     "model": "claude-opus-4-8",
