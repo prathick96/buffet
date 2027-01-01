@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:57:54+00:00",
+  "updated": "2027-01-01T03:29:32+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,37 +9,37 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3505,
-    "directional": 2359,
+    "scored": 3508,
+    "directional": 2360,
     "ties": 894,
     "pending": 13,
     "hit_rate": 0.503,
-    "avg_signal_return_pct": 0.257,
-    "sample": 2359,
+    "avg_signal_return_pct": 0.256,
+    "sample": 2360,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3505,
-      "directional": 2361,
-      "ties": 1144,
-      "hit_rate": 0.504,
-      "avg_signal_return_pct": 0.259
+      "scored": 3508,
+      "directional": 2362,
+      "ties": 1146,
+      "hit_rate": 0.503,
+      "avg_signal_return_pct": 0.258
     },
     "259200": {
       "horizon_days": 3.0,
-      "scored": 3478,
-      "directional": 2795,
+      "scored": 3480,
+      "directional": 2797,
       "ties": 683,
       "hit_rate": 0.487,
       "avg_signal_return_pct": 0.184
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3439,
-      "directional": 2820,
-      "ties": 619,
+      "scored": 3441,
+      "directional": 2821,
+      "ties": 620,
       "hit_rate": 0.493,
       "avg_signal_return_pct": 0.358
     }
@@ -93,22 +93,22 @@
     {
       "symbol": "TCS.NS",
       "horizon_days": 1.0,
-      "n": 217,
+      "n": 218,
       "wins": 119,
-      "hit_shrunk": 0.5459,
-      "avg_signed_return_pct": 0.366,
-      "multiplier": 0.7293
+      "hit_shrunk": 0.5435,
+      "avg_signed_return_pct": 0.348,
+      "multiplier": 0.7174
     }
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3505,
+    "scored": 3508,
     "pending": 13
   },
   "billing": {
     "model": "claude-opus-4-8",
     "budget_usd": 20.0,
-    "month": "2026-12",
+    "month": "2027-01",
     "cost_usd": 0.0,
     "calls": 0,
     "input_tokens": 0,
