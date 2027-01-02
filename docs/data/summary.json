@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T07:34:39+00:00",
+  "updated": "2027-01-02T14:57:44+00:00",
   "mode": "paper",
   "goal": {
     "start": 20.0,
@@ -9,23 +9,23 @@
     "current_capital": 20.0
   },
   "forward_test": {
-    "scored": 3518,
-    "directional": 2367,
-    "ties": 897,
+    "scored": 3521,
+    "directional": 2369,
+    "ties": 898,
     "pending": 13,
-    "hit_rate": 0.503,
-    "avg_signal_return_pct": 0.253,
-    "sample": 2367,
+    "hit_rate": 0.502,
+    "avg_signal_return_pct": 0.249,
+    "sample": 2369,
     "verdict": "EDGE FORMING \u2014 hit-rate > 50% and positive signal return"
   },
   "by_horizon": {
     "86400": {
       "horizon_days": 1.0,
-      "scored": 3518,
-      "directional": 2369,
-      "ties": 1149,
+      "scored": 3521,
+      "directional": 2371,
+      "ties": 1150,
       "hit_rate": 0.503,
-      "avg_signal_return_pct": 0.255
+      "avg_signal_return_pct": 0.251
     },
     "259200": {
       "horizon_days": 3.0,
@@ -37,11 +37,11 @@
     },
     "604800": {
       "horizon_days": 7.0,
-      "scored": 3451,
-      "directional": 2829,
+      "scored": 3453,
+      "directional": 2831,
       "ties": 622,
-      "hit_rate": 0.493,
-      "avg_signal_return_pct": 0.354
+      "hit_rate": 0.492,
+      "avg_signal_return_pct": 0.35
     }
   },
   "calibration": [
@@ -57,20 +57,20 @@
     {
       "symbol": "BTC/USDT",
       "horizon_days": 1.0,
-      "n": 911,
+      "n": 912,
       "wins": 467,
-      "hit_shrunk": 0.5125,
-      "avg_signed_return_pct": 0.286,
-      "multiplier": 0.5623
+      "hit_shrunk": 0.5119,
+      "avg_signed_return_pct": 0.281,
+      "multiplier": 0.5595
     },
     {
       "symbol": "ETH/USDT",
       "horizon_days": 1.0,
-      "n": 907,
+      "n": 908,
       "wins": 446,
-      "hit_shrunk": 0.4918,
-      "avg_signed_return_pct": 0.261,
-      "multiplier": 0.4592
+      "hit_shrunk": 0.4913,
+      "avg_signed_return_pct": 0.255,
+      "multiplier": 0.4565
     },
     {
       "symbol": "NVDA",
@@ -102,7 +102,7 @@
   ],
   "counts": {
     "predictions": 200,
-    "scored": 3518,
+    "scored": 3521,
     "pending": 13
   },
   "billing": {
