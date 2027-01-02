@@ -1,5 +1,31 @@
 [
   {
+    "id": 3531,
+    "time": "2027-01-02T07:34:30+00:00",
+    "symbol": "ETH/USDT",
+    "price": 1525.58,
+    "action": "SELL",
+    "conviction": 0.709,
+    "sentiment": "BEARISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
+    "id": 3530,
+    "time": "2027-01-02T07:34:27+00:00",
+    "symbol": "BTC/USDT",
+    "price": 46877.6,
+    "action": "SELL",
+    "conviction": 0.559,
+    "sentiment": "BEARISH",
+    "scored": false,
+    "exit_price": null,
+    "fwd_return_pct": null,
+    "correct": null
+  },
+  {
     "id": 3529,
     "time": "2027-01-02T00:59:54+00:00",
     "symbol": "ETH/USDT",
@@ -124,10 +150,10 @@
     "action": "BUY",
     "conviction": 0.259,
     "sentiment": "BULLISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 1543.96,
+    "fwd_return_pct": -3.222,
+    "correct": false
   },
   {
     "id": 3519,
@@ -137,10 +163,10 @@
     "action": "BUY",
     "conviction": 0.199,
     "sentiment": "BULLISH",
-    "scored": false,
-    "exit_price": null,
-    "fwd_return_pct": null,
-    "correct": null
+    "scored": true,
+    "exit_price": 47280.4,
+    "fwd_return_pct": -4.187,
+    "correct": false
   },
   {
     "id": 3518,
@@ -2572,31 +2598,5 @@
     "exit_price": 1496.43,
     "fwd_return_pct": 2.3,
     "correct": true
-  },
-  {
-    "id": 3331,
-    "time": "2026-12-17T15:29:54+00:00",
-    "symbol": "BTC/USDT",
-    "price": 45349.4,
-    "action": "SELL",
-    "conviction": 0.249,
-    "sentiment": "BEARISH",
-    "scored": true,
-    "exit_price": 45382.3,
-    "fwd_return_pct": 0.073,
-    "correct": null
-  },
-  {
-    "id": 3330,
-    "time": "2026-12-17T08:05:27+00:00",
-    "symbol": "TCS.NS",
-    "price": 2510.0,
-    "action": "SELL",
-    "conviction": 0.6,
-    "sentiment": "NEUTRAL",
-    "scored": true,
-    "exit_price": 2506.39990234375,
-    "fwd_return_pct": -0.143,
-    "correct": null
   }
 ]
